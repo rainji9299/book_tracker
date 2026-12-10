@@ -2,7 +2,7 @@
 
 A personal reading log for 2026: what I've read, what I'm reading now, and the pile I'm working through.
 
-**Live site:** _add your GitHub Pages link here_
+**Live site:** _[add your GitHub Pages link here_](https://rainji9299.github.io/book_tracker/)
 
 ## What it shows
 
